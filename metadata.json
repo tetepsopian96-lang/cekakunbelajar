@@ -1,0 +1,6 @@
+{
+  "name": "Portal Cek Akun Belajar Siswa",
+  "description": "Portal mandiri siswa untuk mengecek email dan status akun belajar dengan kombinasi NISN dan NIS, dilengkapi dashboard admin untuk impor dan penggabungan 2 file Excel terhubung ke Supabase.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
